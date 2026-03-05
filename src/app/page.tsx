@@ -54,27 +54,27 @@ export default function LandingPage() {
               imageSrc: "http://img.b2bpic.net/free-photo/mechanic-replaces-car-engine-garage_482257-76094.jpg",              imageAlt: "Professional mechanic working on vehicle"
             },
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/truck-workshop-interior-with-tools-cart-laptop-computer-diagnostics-tool-servicing-truck-vehicles_342744-1345.jpg",              imageAlt: "Advanced diagnostic equipment"
+              imageSrc: "http://img.b2bpic.net/free-photo/truck-workshop-interior-with-tools-cart-laptop-computer-diagnostics-tool-servicing-truck-vehicles_342744-1345.jpg?_wi=1",              imageAlt: "Advanced diagnostic equipment"
             },
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/close-up-shot-screw-cutting-machine-factory-that-makes-metal-details_645730-52.jpg",              imageAlt: "Modern automotive workshop"
+              imageSrc: "http://img.b2bpic.net/free-photo/close-up-shot-screw-cutting-machine-factory-that-makes-metal-details_645730-52.jpg?_wi=1",              imageAlt: "Modern automotive workshop"
             },
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/closeup-auto-repairman-checking-car-oil-workshop_637285-7638.jpg",              imageAlt: "Vehicle maintenance in progress"
+              imageSrc: "http://img.b2bpic.net/free-photo/closeup-auto-repairman-checking-car-oil-workshop_637285-7638.jpg?_wi=1",              imageAlt: "Vehicle maintenance in progress"
             },
           ]}
           rightCarouselItems={[
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/speeding-cars-blur-blue-modern-city-rush-generated-by-ai_188544-13501.jpg",              imageAlt: "ADAS technology systems"
+              imageSrc: "http://img.b2bpic.net/free-photo/speeding-cars-blur-blue-modern-city-rush-generated-by-ai_188544-13501.jpg?_wi=1",              imageAlt: "ADAS technology systems"
             },
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/young-worried-businessman-talking-with-african-american-auto-mechanic-about-costs-car-reparation-auto-repair-shop_637285-4251.jpg",              imageAlt: "Professional vehicle inspection"
+              imageSrc: "http://img.b2bpic.net/free-photo/young-worried-businessman-talking-with-african-american-auto-mechanic-about-costs-car-reparation-auto-repair-shop_637285-4251.jpg?_wi=1",              imageAlt: "Professional vehicle inspection"
             },
             {
               imageSrc: "http://img.b2bpic.net/free-photo/close-up-person-working-call-center_23-2149288179.jpg",              imageAlt: "Friendly customer service"
             },
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/he-is-confident-small-business-owner_637285-9324.jpg",              imageAlt: "Experienced technician"
+              imageSrc: "http://img.b2bpic.net/free-photo/he-is-confident-small-business-owner_637285-9324.jpg?_wi=1",              imageAlt: "Experienced technician"
             },
           ]}
           carouselPosition="right"
@@ -100,7 +100,7 @@ export default function LandingPage() {
             { value: "500+", title: "Satisfied Customers Annually" },
             { value: "24hr", title: "Average Turnaround Time" },
           ]}
-          imageSrc="http://img.b2bpic.net/free-photo/close-up-shot-screw-cutting-machine-factory-that-makes-metal-details_645730-52.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/close-up-shot-screw-cutting-machine-factory-that-makes-metal-details_645730-52.jpg?_wi=2"
           imageAlt="Adas Exclusive workshop"
           useInvertedBackground={false}
           mediaAnimation="blur-reveal"
@@ -117,27 +117,27 @@ export default function LandingPage() {
           description="From routine maintenance to advanced ADAS diagnostics, we offer the full range of services to keep your vehicle running safely and reliably."
           features={[
             {
-              title: "Check Engine Light Diagnostics",              description: "Accurate diagnosis using state-of-the-art equipment",              imageSrc: "http://img.b2bpic.net/free-photo/truck-workshop-interior-with-tools-cart-laptop-computer-diagnostics-tool-servicing-truck-vehicles_342744-1345.jpg",              imageAlt: "Diagnostic scanning",              buttonIcon: CheckCircle,
+              title: "Check Engine Light Diagnostics",              description: "Accurate diagnosis using state-of-the-art equipment",              imageSrc: "http://img.b2bpic.net/free-photo/truck-workshop-interior-with-tools-cart-laptop-computer-diagnostics-tool-servicing-truck-vehicles_342744-1345.jpg?_wi=2",              imageAlt: "Diagnostic scanning",              buttonIcon: CheckCircle,
               buttonHref: "#contact"
             },
             {
-              title: "ADAS Specialist Services",              description: "Advanced driver-assistance systems calibration and repair",              imageSrc: "http://img.b2bpic.net/free-photo/speeding-cars-blur-blue-modern-city-rush-generated-by-ai_188544-13501.jpg",              imageAlt: "ADAS technology",              buttonIcon: CheckCircle,
+              title: "ADAS Specialist Services",              description: "Advanced driver-assistance systems calibration and repair",              imageSrc: "http://img.b2bpic.net/free-photo/speeding-cars-blur-blue-modern-city-rush-generated-by-ai_188544-13501.jpg?_wi=2",              imageAlt: "ADAS technology",              buttonIcon: CheckCircle,
               buttonHref: "#contact"
             },
             {
-              title: "General Vehicle Diagnostics",              description: "Comprehensive system analysis for any make or model",              imageSrc: "http://img.b2bpic.net/free-photo/truck-workshop-interior-with-tools-cart-laptop-computer-diagnostics-tool-servicing-truck-vehicles_342744-1345.jpg",              imageAlt: "Vehicle diagnostics",              buttonIcon: CheckCircle,
+              title: "General Vehicle Diagnostics",              description: "Comprehensive system analysis for any make or model",              imageSrc: "http://img.b2bpic.net/free-photo/truck-workshop-interior-with-tools-cart-laptop-computer-diagnostics-tool-servicing-truck-vehicles_342744-1345.jpg?_wi=3",              imageAlt: "Vehicle diagnostics",              buttonIcon: CheckCircle,
               buttonHref: "#contact"
             },
             {
-              title: "Pre-Purchase Vehicle Inspections",              description: "Thorough inspection before you buy",              imageSrc: "http://img.b2bpic.net/free-photo/young-worried-businessman-talking-with-african-american-auto-mechanic-about-costs-car-reparation-auto-repair-shop_637285-4251.jpg",              imageAlt: "Vehicle inspection",              buttonIcon: CheckCircle,
+              title: "Pre-Purchase Vehicle Inspections",              description: "Thorough inspection before you buy",              imageSrc: "http://img.b2bpic.net/free-photo/young-worried-businessman-talking-with-african-american-auto-mechanic-about-costs-car-reparation-auto-repair-shop_637285-4251.jpg?_wi=2",              imageAlt: "Vehicle inspection",              buttonIcon: CheckCircle,
               buttonHref: "#contact"
             },
             {
-              title: "Routine Auto Maintenance",              description: "Oil changes, filters, fluid checks, and preventive care",              imageSrc: "http://img.b2bpic.net/free-photo/closeup-auto-repairman-checking-car-oil-workshop_637285-7638.jpg",              imageAlt: "Routine maintenance",              buttonIcon: CheckCircle,
+              title: "Routine Auto Maintenance",              description: "Oil changes, filters, fluid checks, and preventive care",              imageSrc: "http://img.b2bpic.net/free-photo/closeup-auto-repairman-checking-car-oil-workshop_637285-7638.jpg?_wi=2",              imageAlt: "Routine maintenance",              buttonIcon: CheckCircle,
               buttonHref: "#contact"
             },
             {
-              title: "Auto Diagnosis & Inspection",              description: "Expert assessment of any automotive concern",              imageSrc: "http://img.b2bpic.net/free-photo/close-up-shot-screw-cutting-machine-factory-that-makes-metal-details_645730-52.jpg",              imageAlt: "Professional service",              buttonIcon: CheckCircle,
+              title: "Auto Diagnosis & Inspection",              description: "Expert assessment of any automotive concern",              imageSrc: "http://img.b2bpic.net/free-photo/close-up-shot-screw-cutting-machine-factory-that-makes-metal-details_645730-52.jpg?_wi=3",              imageAlt: "Professional service",              buttonIcon: CheckCircle,
               buttonHref: "#contact"
             },
           ]}
@@ -157,7 +157,7 @@ export default function LandingPage() {
             { value: "15+", title: "Years of Industry Experience" },
             { value: "98%", title: "Customer Satisfaction Rating" },
           ]}
-          imageSrc="http://img.b2bpic.net/free-photo/he-is-confident-small-business-owner_637285-9324.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/he-is-confident-small-business-owner_637285-9324.jpg?_wi=2"
           imageAlt="Experienced technician team"
           useInvertedBackground={false}
           mediaAnimation="blur-reveal"
@@ -175,27 +175,27 @@ export default function LandingPage() {
           testimonials={[
             {
               id: "1",              name: "Maria Rodriguez",              handle: "@maria_r_gardengr",              testimonial: "Adas Exclusive diagnosed my check engine light in 30 minutes. Honest price, no surprises. Highly recommend!",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/young-businesswoman-portrait-office_1262-1506.jpg",              imageAlt: "Maria Rodriguez"
+              imageSrc: "http://img.b2bpic.net/free-photo/young-businesswoman-portrait-office_1262-1506.jpg?_wi=1",              imageAlt: "Maria Rodriguez"
             },
             {
               id: "2",              name: "David Chen",              handle: "@davidchanmech",              testimonial: "Best auto repair shop in Garden Grove. They fixed my ADAS system perfectly. Professional and friendly.",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/handsome-business-man-wearing-suit-looking-camera-smiling-broadly-with-happy-face-standing-white-background_141793-54115.jpg",              imageAlt: "David Chen"
+              imageSrc: "http://img.b2bpic.net/free-photo/handsome-business-man-wearing-suit-looking-camera-smiling-broadly-with-happy-face-standing-white-background_141793-54115.jpg?_wi=1",              imageAlt: "David Chen"
             },
             {
               id: "3",              name: "Jennifer Martinez",              handle: "@jen_drives_oc",              testimonial: "I got my pre-purchase inspection done here before buying my Honda. Thorough and fair pricing. So glad I found them!",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/smiling-man-sitting-cafe-table-gesturing_1262-1141.jpg",              imageAlt: "Jennifer Martinez"
+              imageSrc: "http://img.b2bpic.net/free-photo/smiling-man-sitting-cafe-table-gesturing_1262-1141.jpg?_wi=1",              imageAlt: "Jennifer Martinez"
             },
             {
               id: "4",              name: "Michael Torres",              handle: "@michaelt_auto",              testimonial: "Open 7-7 every day is perfect for my schedule. They got me in quickly and fixed my car the same day.",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/young-businesswoman-portrait-office_1262-1506.jpg",              imageAlt: "Michael Torres"
+              imageSrc: "http://img.b2bpic.net/free-photo/young-businesswoman-portrait-office_1262-1506.jpg?_wi=2",              imageAlt: "Michael Torres"
             },
             {
               id: "5",              name: "Sarah Williams",              handle: "@sarahw_vw",              testimonial: "Very knowledgeable team. They explained everything in detail and helped me understand what my car needed.",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/handsome-business-man-wearing-suit-looking-camera-smiling-broadly-with-happy-face-standing-white-background_141793-54115.jpg",              imageAlt: "Sarah Williams"
+              imageSrc: "http://img.b2bpic.net/free-photo/handsome-business-man-wearing-suit-looking-camera-smiling-broadly-with-happy-face-standing-white-background_141793-54115.jpg?_wi=2",              imageAlt: "Sarah Williams"
             },
             {
               id: "6",              name: "Robert Kim",              handle: "@robkimca",              testimonial: "Adas Exclusive is the real deal. Honest diagnostics, fair prices, and friendly service. This is my go-to shop now.",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/smiling-man-sitting-cafe-table-gesturing_1262-1141.jpg",              imageAlt: "Robert Kim"
+              imageSrc: "http://img.b2bpic.net/free-photo/smiling-man-sitting-cafe-table-gesturing_1262-1141.jpg?_wi=2",              imageAlt: "Robert Kim"
             },
           ]}
           showRating={true}
